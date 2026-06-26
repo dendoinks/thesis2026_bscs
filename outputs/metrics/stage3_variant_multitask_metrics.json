@@ -1,0 +1,12 @@
+{
+    "validation_accuracy": 0.9514722816252673,
+    "validation_macro_f1": 0.949598502796314,
+    "validation_mae": 32.13905222950806,
+    "validation_mse": 1784.4557823037655,
+    "validation_mape": 36.09931929243213,
+    "tfidf_dim": 154,
+    "method_dim": 67,
+    "num_classes": 30,
+    "calorie_mean_train": 124.22572838693758,
+    "calorie_std_train": 95.32416458739046
+}

@@ -1,0 +1,691 @@
+{
+    "adobo": {
+        "ingredients": [
+            "chicken",
+            "soy_sauce",
+            "vinegar",
+            "garlic",
+            "onion",
+            "bay_leaves",
+            "peppercorns",
+            "salt",
+            "pepper",
+            "potatoes",
+            "water",
+            "oil"
+        ],
+        "methods": [
+            "marinated",
+            "seared",
+            "boiled",
+            "braised",
+            "simmered",
+            "reduced"
+        ]
+    },
+    "adobong manok sa gata": {
+        "ingredients": [
+            "chicken",
+            "coconut milk",
+            "chicken cube",
+            "white vinegar",
+            "soy sauce",
+            "garlic",
+            "dried bay leaves",
+            "whole peppercorn",
+            "cooking oil"
+        ],
+        "methods": [
+            "crushed",
+            "sauteed",
+            "browned",
+            "fried",
+            "boiled",
+            "stirred",
+            "covered",
+            "simmered",
+            "reduced"
+        ]
+    },
+    "beef mechado": {
+        "ingredients": [
+            "beef",
+            "pork_fat",
+            "potatoes",
+            "carrots",
+            "calamansi",
+            "soy_sauce",
+            "tomato_sauce",
+            "onion",
+            "garlic",
+            "bay_leaves",
+            "bell_peppers",
+            "water",
+            "salt",
+            "pepper"
+        ],
+        "methods": [
+            "larded",
+            "seared",
+            "sauteed",
+            "braised",
+            "simmered",
+            "reduced"
+        ]
+    },
+    "bicol express": {
+        "ingredients": [
+            "pork_belly",
+            "coconut_milk",
+            "coconut_cream",
+            "shrimp_paste",
+            "finger_chilies",
+            "thai_chili_peppers",
+            "garlic",
+            "onion",
+            "water",
+            "oil",
+            "salt",
+            "pepper"
+        ],
+        "methods": [
+            "sauteed",
+            "infused",
+            "simmered",
+            "rendered",
+            "creamed"
+        ]
+    },
+    "bulalo": {
+        "ingredients": [
+            "beef_shank",
+            "cabbage",
+            "bok_choy",
+            "corn_cobs",
+            "whole_peppercorns",
+            "green_onions",
+            "onion",
+            "water",
+            "fish_sauce"
+        ],
+        "methods": [
+            "boiled",
+            "simmered",
+            "tenderized",
+            "pressure-cooked",
+            "steeped"
+        ]
+    },
+    "chopsuey": {
+        "ingredients": [
+            "carrot",
+            "broccoli",
+            "cauliflower",
+            "cabbage",
+            "red_bell_pepper",
+            "bell_pepper",
+            "canola_oil",
+            "chicken_liver",
+            "onion",
+            "garlic",
+            "chicken_thigh_fillets",
+            "poaching_liquid",
+            "oyster_sauce",
+            "baby_corn",
+            "quail_eggs",
+            "water",
+            "cornstarch",
+            "salt",
+            "pepper"
+        ],
+        "methods": [
+            "pan-fried",
+            "sauted",
+            "stir-fried",
+            "boiled",
+            "simmered",
+            "tossed",
+            "thickened"
+        ]
+    },
+    "daing na bangus": {
+        "ingredients": [
+            "bangus",
+            "vinegar",
+            "garlic",
+            "peppercorns",
+            "salt",
+            "oil"
+        ],
+        "methods": [
+            "marinated",
+            "cured",
+            "fried"
+        ]
+    },
+    "escabeche": {
+        "ingredients": [
+            "lapu-lapu",
+            "salt",
+            "pepper",
+            "canola_oil",
+            "onion",
+            "garlic",
+            "ginger",
+            "green_papaya",
+            "red_bell_pepper",
+            "green_bell_pepper",
+            "vinegar",
+            "sugar",
+            "ketchup",
+            "water",
+            "cornstarch"
+        ],
+        "methods": [
+            "fried",
+            "sauteed",
+            "simmered",
+            "thickened",
+            "glazed"
+        ]
+    },
+    "filipino fruit salad": {
+        "ingredients": [
+            "macaroni_pasta",
+            "fruit_cocktail",
+            "pineapple",
+            "nata_de_coco",
+            "kaong",
+            "cheese",
+            "table_cream",
+            "sweetened_condensed_milk"
+        ],
+        "methods": [
+            "boiled",
+            "chilled",
+            "tossed",
+            "combined",
+            "frozen"
+        ]
+    },
+    "ginataang isda": {
+        "ingredients": [
+            "tilapia",
+            "coconut_milk",
+            "garlic",
+            "onion",
+            "ginger",
+            "long_green_pepper",
+            "fish_sauce",
+            "thai_chili_pepper",
+            "ground_black_pepper",
+            "spinach",
+            "cooking_oil"
+        ],
+        "methods": [
+            "sauteed",
+            "simmered",
+            "infused",
+            "steeped"
+        ]
+    },
+    "ginataang sitaw at kalabasa": {
+        "ingredients": [
+            "squash",
+            "string_beans",
+            "pork",
+            "knorr_pork_cube",
+            "coconut_milk",
+            "onion",
+            "ginger",
+            "garlic",
+            "ground_black_pepper",
+            "cooking_oil",
+            "fish_sauce"
+        ],
+        "methods": [
+            "sauteed",
+            "simmered",
+            "stewed",
+            "rendered"
+        ]
+    },
+    "ginisang ampalaya": {
+        "ingredients": [
+            "ampalaya",
+            "canola_oil",
+            "onion",
+            "garlic",
+            "roma_tomatoes",
+            "fish_sauce",
+            "shrimp",
+            "water",
+            "eggs",
+            "sugar",
+            "salt",
+            "pepper"
+        ],
+        "methods": [
+            "soaked",
+            "sauteed",
+            "stir-fried",
+            "scrambled"
+        ]
+    },
+    "ginisang munggo": {
+        "ingredients": [
+            "mung beans",
+            "garlic",
+            "pork",
+            "spinach",
+            "tomato",
+            "onion",
+            "shrimp",
+            "fish_sauce",
+            "water",
+            "knorr_beef_cube",
+            "crushed_pork_rind",
+            "ground_black_pepper"
+        ],
+        "methods": [
+            "boiled",
+            "smashed",
+            "sauteed",
+            "simmered",
+            "topped"
+        ]
+    },
+    "ginisang pechay": {
+        "ingredients": [
+            "pechay",
+            "ground_pork",
+            "oyster_sauce",
+            "onion",
+            "garlic",
+            "water",
+            "cooking_oil",
+            "salt",
+            "ground_black_pepper"
+        ],
+        "methods": [
+            "chopped",
+            "sauteed",
+            "browned",
+            "reduced",
+            "covered",
+            "seasoned"
+        ]
+    },
+    "halo-halo": {
+        "ingredients": [
+            "sago",
+            "sweetened_beans",
+            "nata_de_coco",
+            "kaong",
+            "sweetened_saba-bananas",
+            "sweetened_jackfruit_strips",
+            "sweetened_macapuno",
+            "ube_halaya",
+            "shaved_ice",
+            "evaporated_milk",
+            "leche_flan",
+            "ice_cream"
+        ],
+        "methods": [
+            "prepared",
+            "layered",
+            "packed",
+            "drizzled",
+            "topped",
+            "garnished"
+        ]
+    },
+    "kare-kare": {
+        "ingredients": [
+            "oxtail",
+            "banana_flower_bud",
+            "pechay",
+            "string_beans",
+            "Chinese_eggplant",
+            "ground_peanuts",
+            "peanut_butter",
+            "shrimp_paste",
+            "water",
+            "annatto_seeds",
+            "toasted_ground_rice",
+            "garlic",
+            "onion",
+            "salt",
+            "pepper"
+        ],
+        "methods": [
+            "boiled",
+            "simmered",
+            "tenderized",
+            "sauteed",
+            "mixed",
+            "seasoned"
+        ]
+    },
+    "kusido": {
+        "ingredients": [
+            "tilapia",
+            "tomatoes",
+            "onion",
+            "long_green_pepper",
+            "ginger",
+            "sweet_potato_leaves",
+            "calamansi_juice",
+            "water",
+            "salt"
+        ],
+        "methods": [
+            "boiled",
+            "soured",
+            "poached",
+            "wilted"
+        ]
+    },
+    "laing": {
+        "ingredients": [
+            "dried_gabi_leaves",
+            "lemongrass_stalks",
+            "canola_oil",
+            "onion",
+            "garlic",
+            "ginger",
+            "pork_belly",
+            "pepper",
+            "shrimp_paste",
+            "coconut_milk",
+            "thai_chili_peppers",
+            "coconut_cream",
+            "salt"
+        ],
+        "methods": [
+            "layered",
+            "simmered",
+            "undisturbed",
+            "infused",
+            "reduced"
+        ]
+    },
+    "leche flan": {
+        "ingredients": [
+            "eggs",
+            "condensed_milk",
+            "milk",
+            "granulated_sugar",
+            "vanilla extract"
+        ],
+        "methods": [
+            "separated",
+            "beaten",
+            "caramelized",
+            "steamed",
+            "chilled"
+        ]
+    },
+    "lechon kawali": {
+        "ingredients": [
+            "pork_belly",
+            "garlic",
+            "bay_leaves",
+            "salt",
+            "peppercorns",
+            "vinegar",
+            "cooking_oil"
+        ],
+        "methods": [
+            "boiled",
+            "scored",
+            "air-dried",
+            "chilled",
+            "deep-fried",
+            "rested"
+        ]
+    },
+    "lumpiang shanghai": {
+        "ingredients": [
+            "lumpia_wrapper",
+            "cooking_oil",
+            "ground_pork",
+            "onion",
+            "carrots",
+            "garlic_powder",
+            "ground_black_pepper",
+            "parsley",
+            "salt",
+            "sesame_oil",
+            "eggs"
+        ],
+        "methods": [
+            "combined",
+            "folded",
+            "rolled",
+            "deep-fried",
+            "drained"
+        ]
+    },
+    "paksiw na isda": {
+        "ingredients": [
+            "milkfish",
+            "eggplant",
+            "onion",
+            "garlic",
+            "ginger",
+            "vinegar",
+            "water",
+            "finger_chili_pepper",
+            "salt",
+            "peppercorns",
+            "canola_oil"
+        ],
+        "methods": [
+            "layered",
+            "boiled",
+            "stewed",
+            "simmered"
+        ]
+    },
+    "pancit palabok": {
+        "ingredients": [
+            "palabok_noodles",
+            "water",
+            "knorr_shrimp_cube",
+            "pork_shoulder",
+            "tinapa_flakes",
+            "all-purpose_flour",
+            "annatto_water",
+            "fish_sauce",
+            "ground_black_pepper",
+            "cooking_oil",
+            "shrimp",
+            "napa_cabbage",
+            "boiled_eggs",
+            "crushed_chicharon",
+            "scallions"
+        ],
+        "methods": [
+            "soaked",
+            "boiled",
+            "sauteed",
+            "simmered",
+            "thickened",
+            "assembled"
+        ]
+    },
+    "pancit": {
+        "ingredients": [
+            "pancit_bihon",
+            "pancit_canton",
+            "pork_belly",
+            "carrot",
+            "cabbage",
+            "onion",
+            "garlic",
+            "parsley",
+            "maggi_magic_chicken_cube",
+            "soy_sauce",
+            "oyster_sauce",
+            "water",
+            "cooking_oil",
+            "ground_black_pepper",
+            "fish_sauce"
+        ],
+        "methods": [
+            "sauteed",
+            "braised",
+            "stir-fried",
+            "simmered"
+        ]
+    },
+    "pinakbet": {
+        "ingredients": [
+            "canola_oil",
+            "onion",
+            "garlic",
+            "pork_belly",
+            "shrimp_paste",
+            "roma_tomatoes",
+            "water",
+            "kalabasa",
+            "okra",
+            "long_beans",
+            "ampalaya",
+            "eggplant",
+            "salt",
+            "pepper"
+        ],
+        "methods": [
+            "rendered",
+            "sauteed",
+            "simmered",
+            "steamed"
+        ]
+    },
+    "sinigang na baboy": {
+        "ingredients": [
+            "pork_belly",
+            "kangkong",
+            "green_chili",
+            "tomatoes",
+            "radish",
+            "sitaw",
+            "onion",
+            "okra",
+            "gabi",
+            "water",
+            "sinigang_mix",
+            "fish_sauce",
+            "pepper"
+        ],
+        "methods": [
+            "boiled",
+            "tenderized",
+            "soured",
+            "simmered",
+            "steeped"
+        ]
+    },
+    "sarciadong isda": {
+        "ingredients": [
+            "tilapia",
+            "tomatoes",
+            "onion",
+            "water",
+            "ground_black_pepper",
+            "green_onions",
+            "garlic",
+            "eggs",
+            "fish_sauce"
+        ],
+        "methods": [
+            "fried",
+            "sauteed",
+            "simmered",
+            "scrambled"
+        ]
+    },
+    "sinangag": {
+        "ingredients": [
+            "white_rice",
+            "canola_oil",
+            "garlic",
+            "salt",
+            "pepper",
+            "crispy_garlic",
+            "green_onions"
+        ],
+        "methods": [
+            "chilled",
+            "sauted",
+            "stir-fried",
+            "garnished"
+        ]
+    },
+    "pork sisig": {
+        "ingredients": [
+            "pork_belly",
+            "knorr_liquid_seasoning",
+            "pig_face",
+            "chicken_liver",
+            "onions",
+            "chicharon",
+            "mayonnaise",
+            "onion_powder",
+            "ground_black_pepper",
+            "chili_flakes",
+            "butter",
+            "cooking_oil",
+            "water"
+        ],
+        "methods": [
+            "boiled",
+            "grilled",
+            "minced",
+            "sauteed",
+            "mashed",
+            "sizzled"
+        ]
+    },
+    "tinolang manok": {
+        "ingredients": [
+            "chicken",
+            "papaya",
+            "malunggay",
+            "ginger",
+            "garlic",
+            "onion",
+            "fish sauce",
+            "water",
+            "pepper",
+            "hot_pepper_leaves",
+            "knorr_chicken_cube",
+            "oil"
+        ],
+        "methods": [
+            "sauteed",
+            "seared",
+            "boiled",
+            "skimmed",
+            "simmered",
+            "steeped"
+        ]
+    },
+    "tortang talong": {
+        "ingredients": [
+            "chinese_eggplant",
+            "eggs",
+            "salt",
+            "cooking_oil"
+        ],
+        "methods": [
+            "grilled",
+            "peeled",
+            "flattened",
+            "dipped",
+            "pan-fried"
+        ]
+    }
+}

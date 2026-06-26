@@ -1,0 +1,7 @@
+{
+    "validation_accuracy": 0.9397026891598463,
+    "validation_macro_f1": 0.9386346723631388,
+    "tfidf_dim": 150,
+    "method_dim": 64,
+    "num_classes": 30
+}

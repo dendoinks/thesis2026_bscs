@@ -1,0 +1,166 @@
+[
+    {
+        "detection_number": 1,
+        "yolo_class": "paksiw",
+        "dish_label_used": "paksiw",
+        "yolo_confidence": 0.9768134355545044,
+        "bbox": [
+            70,
+            59,
+            277,
+            260
+        ],
+        "crop_path": "C:\\Users\\Jeayan\\Downloads\\Thesis\\project\\pipeline_outputs\\detection_1_paksiw.jpg",
+        "closest_reference": {
+            "final_score": 0.4368743300437927,
+            "embedding_similarity": 0.4368743300437927,
+            "area_diff": null,
+            "query_area_ratio": 0.211817843866171,
+            "reference_area_ratio": null,
+            "reference_label": "paksiw",
+            "reference_file": "paksiw_330g.png",
+            "estimated_grams": 330,
+            "metadata": {
+                "dish_name": "paksiw",
+                "filename": "paksiw_330g.png",
+                "image_path": "C:/Users/Jeayan/Downloads/reference\\paksiw\\paksiw_330g.png",
+                "grams": 330
+            }
+        },
+        "estimated_grams": 330.0,
+        "kcal_per_gram": 0.7849056603773585,
+        "estimated_calories": 259.0188679245283
+    },
+    {
+        "detection_number": 2,
+        "yolo_class": "lechon-kawali",
+        "dish_label_used": "lechon",
+        "yolo_confidence": 0.9558741450309753,
+        "bbox": [
+            385,
+            171,
+            514,
+            275
+        ],
+        "crop_path": "C:\\Users\\Jeayan\\Downloads\\Thesis\\project\\pipeline_outputs\\detection_2_lechon.jpg",
+        "closest_reference": {
+            "final_score": -0.0012011565468814586,
+            "embedding_similarity": 0.21729646623134613,
+            "area_diff": 0.0012011565468814586,
+            "query_area_ratio": 0.037201156546881456,
+            "reference_area_ratio": 0.036,
+            "reference_label": "lechon",
+            "reference_file": "lechon-kawali_71g.png",
+            "estimated_grams": 71,
+            "metadata": {
+                "dish_name": "lechon-kawali",
+                "filename": "lechon-kawali_71g.png",
+                "image_path": "C:/Users/Jeayan/Downloads/reference\\lechon-kawali\\lechon-kawali_71g.png",
+                "grams": 71,
+                "food_area_ratio": 0.036
+            }
+        },
+        "estimated_grams": 71.0,
+        "kcal_per_gram": 5.12,
+        "estimated_calories": 363.52
+    },
+    {
+        "detection_number": 3,
+        "yolo_class": "pancit",
+        "dish_label_used": "pancit",
+        "yolo_confidence": 0.8496109843254089,
+        "bbox": [
+            413,
+            244,
+            570,
+            400
+        ],
+        "crop_path": "C:\\Users\\Jeayan\\Downloads\\Thesis\\project\\pipeline_outputs\\detection_3_pancit.jpg",
+        "closest_reference": {
+            "final_score": -0.0009107806691449893,
+            "embedding_similarity": 0.2388191968202591,
+            "area_diff": 0.0009107806691449893,
+            "query_area_ratio": 0.09708921933085501,
+            "reference_area_ratio": 0.098,
+            "reference_label": "pancit",
+            "reference_file": "pancit_157g.png",
+            "estimated_grams": 157,
+            "metadata": {
+                "dish_name": "pancit",
+                "filename": "pancit_157g.png",
+                "image_path": "C:/Users/Jeayan/Downloads/reference\\pancit\\pancit_157g.png",
+                "grams": 157,
+                "food_area_ratio": 0.098
+            }
+        },
+        "estimated_grams": 157.0,
+        "kcal_per_gram": 1.1341176470588235,
+        "estimated_calories": 178.05647058823527
+    },
+    {
+        "detection_number": 4,
+        "yolo_class": "lumpiang_shanghai",
+        "dish_label_used": "lumpia",
+        "yolo_confidence": 0.5198529362678528,
+        "bbox": [
+            380,
+            266,
+            424,
+            372
+        ],
+        "crop_path": "C:\\Users\\Jeayan\\Downloads\\Thesis\\project\\pipeline_outputs\\detection_4_lumpia.jpg",
+        "closest_reference": {
+            "final_score": -0.00016274266831887638,
+            "embedding_similarity": 0.24049727618694305,
+            "area_diff": 0.00016274266831887638,
+            "query_area_ratio": 0.022837257331681123,
+            "reference_area_ratio": 0.023,
+            "reference_label": "lumpia",
+            "reference_file": "lumpiang_shanghai_51g.png",
+            "estimated_grams": 51,
+            "metadata": {
+                "dish_name": "lumpiang_shanghai",
+                "filename": "lumpiang_shanghai_51g.png",
+                "image_path": "C:/Users/Jeayan/Downloads/reference\\lumpiang_shanghai\\lumpiang_shanghai_51g.png",
+                "grams": 51,
+                "food_area_ratio": 0.023
+            }
+        },
+        "estimated_grams": 51.0,
+        "kcal_per_gram": 2.942857142857143,
+        "estimated_calories": 150.0857142857143
+    },
+    {
+        "detection_number": 5,
+        "yolo_class": "lumpiang_shanghai",
+        "dish_label_used": "lumpia",
+        "yolo_confidence": 0.47759485244750977,
+        "bbox": [
+            340,
+            261,
+            390,
+            370
+        ],
+        "crop_path": "C:\\Users\\Jeayan\\Downloads\\Thesis\\project\\pipeline_outputs\\detection_5_lumpia.jpg",
+        "closest_reference": {
+            "final_score": -0.0010293267244940105,
+            "embedding_similarity": 0.26543015241622925,
+            "area_diff": 0.0010293267244940105,
+            "query_area_ratio": 0.02402932672449401,
+            "reference_area_ratio": 0.023,
+            "reference_label": "lumpia",
+            "reference_file": "lumpiang_shanghai_51g.png",
+            "estimated_grams": 51,
+            "metadata": {
+                "dish_name": "lumpiang_shanghai",
+                "filename": "lumpiang_shanghai_51g.png",
+                "image_path": "C:/Users/Jeayan/Downloads/reference\\lumpiang_shanghai\\lumpiang_shanghai_51g.png",
+                "grams": 51,
+                "food_area_ratio": 0.023
+            }
+        },
+        "estimated_grams": 51.0,
+        "kcal_per_gram": 2.942857142857143,
+        "estimated_calories": 150.0857142857143
+    }
+]

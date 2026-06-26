@@ -1,0 +1,478 @@
+[
+    {
+        "dish_name": "bicol_express",
+        "filename": "bicol_express_105g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\bicol_express\\bicol_express_105g.png",
+        "grams": 105,
+        "food_area_ratio": 0.051
+    },
+    {
+        "dish_name": "bicol_express",
+        "filename": "bicol_express_157g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\bicol_express\\bicol_express_157g.png",
+        "grams": 157,
+        "food_area_ratio": 0.055
+    },
+    {
+        "dish_name": "bicol_express",
+        "filename": "bicol_express_233g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\bicol_express\\bicol_express_233g.png",
+        "grams": 233,
+        "food_area_ratio": 0.071
+    },
+    {
+        "dish_name": "bicol_express",
+        "filename": "bicol_express_346g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\bicol_express\\bicol_express_346g.png",
+        "grams": 346,
+        "food_area_ratio": 0.079
+    },
+    {
+        "dish_name": "bicol_express",
+        "filename": "bicol_express_48g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\bicol_express\\bicol_express_48g.png",
+        "grams": 48,
+        "food_area_ratio": 0.023
+    },
+    {
+        "dish_name": "bicol_express",
+        "filename": "bicol_express_513g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\bicol_express\\bicol_express_513g.png",
+        "grams": 513,
+        "food_area_ratio": 0.116
+    },
+    {
+        "dish_name": "bicol_express",
+        "filename": "bicol_express_71g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\bicol_express\\bicol_express_71g.png",
+        "grams": 71,
+        "food_area_ratio": 0.034
+    },
+    {
+        "dish_name": "ginataang_sitaw_kalabasa",
+        "filename": "ginataang_sitaw_kalabasa_105g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\ginataang_sitaw_kalabasa\\ginataang_sitaw_kalabasa_105g.png",
+        "grams": 105,
+        "food_area_ratio": 0.065
+    },
+    {
+        "dish_name": "ginataang_sitaw_kalabasa",
+        "filename": "ginataang_sitaw_kalabasa_157g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\ginataang_sitaw_kalabasa\\ginataang_sitaw_kalabasa_157g.png",
+        "grams": 157,
+        "food_area_ratio": 0.073
+    },
+    {
+        "dish_name": "ginataang_sitaw_kalabasa",
+        "filename": "ginataang_sitaw_kalabasa_233g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\ginataang_sitaw_kalabasa\\ginataang_sitaw_kalabasa_233g.png",
+        "grams": 233,
+        "food_area_ratio": 0.0793
+    },
+    {
+        "dish_name": "ginataang_sitaw_kalabasa",
+        "filename": "ginataang_sitaw_kalabasa_346g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\ginataang_sitaw_kalabasa\\ginataang_sitaw_kalabasa_346g.png",
+        "grams": 346,
+        "food_area_ratio": 0.128
+    },
+    {
+        "dish_name": "ginataang_sitaw_kalabasa",
+        "filename": "ginataang_sitaw_kalabasa_48g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\ginataang_sitaw_kalabasa\\ginataang_sitaw_kalabasa_48g.png",
+        "grams": 48,
+        "food_area_ratio": 0.029
+    },
+    {
+        "dish_name": "ginataang_sitaw_kalabasa",
+        "filename": "ginataang_sitaw_kalabasa_513g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\ginataang_sitaw_kalabasa\\ginataang_sitaw_kalabasa_513g.png",
+        "grams": 513,
+        "food_area_ratio": 0.146
+    },
+    {
+        "dish_name": "ginataang_sitaw_kalabasa",
+        "filename": "ginataang_sitaw_kalabasa_71g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\ginataang_sitaw_kalabasa\\ginataang_sitaw_kalabasa_71g.png",
+        "grams": 71,
+        "food_area_ratio": 0.042
+    },
+    {
+        "dish_name": "laing",
+        "filename": "laing_105g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\laing\\laing_105g.png",
+        "grams": 105,
+        "food_area_ratio": 0.065
+    },
+    {
+        "dish_name": "laing",
+        "filename": "laing_157g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\laing\\laing_157g.png",
+        "grams": 157,
+        "food_area_ratio": 0.08
+    },
+    {
+        "dish_name": "laing",
+        "filename": "laing_233g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\laing\\laing_233g.png",
+        "grams": 233,
+        "food_area_ratio": 0.097
+    },
+    {
+        "dish_name": "laing",
+        "filename": "laing_346g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\laing\\laing_346g.png",
+        "grams": 346,
+        "food_area_ratio": 0.125
+    },
+    {
+        "dish_name": "laing",
+        "filename": "laing_48g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\laing\\laing_48g.png",
+        "grams": 48,
+        "food_area_ratio": 0.025
+    },
+    {
+        "dish_name": "laing",
+        "filename": "laing_513g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\laing\\laing_513g.png",
+        "grams": 513,
+        "food_area_ratio": 0.171
+    },
+    {
+        "dish_name": "laing",
+        "filename": "laing_71g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\laing\\laing_71g.png",
+        "grams": 71,
+        "food_area_ratio": 0.046
+    },
+    {
+        "dish_name": "lechon-kawali",
+        "filename": "lechon-kawali_105g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lechon-kawali\\lechon-kawali_105g.png",
+        "grams": 105,
+        "food_area_ratio": 0.065
+    },
+    {
+        "dish_name": "lechon-kawali",
+        "filename": "lechon-kawali_157g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lechon-kawali\\lechon-kawali_157g.png",
+        "grams": 157,
+        "food_area_ratio": 0.087
+    },
+    {
+        "dish_name": "lechon-kawali",
+        "filename": "lechon-kawali_233g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lechon-kawali\\lechon-kawali_233g.png",
+        "grams": 233,
+        "food_area_ratio": 0.094
+    },
+    {
+        "dish_name": "lechon-kawali",
+        "filename": "lechon-kawali_346g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lechon-kawali\\lechon-kawali_346g.png",
+        "grams": 346,
+        "food_area_ratio": 0.104
+    },
+    {
+        "dish_name": "lechon-kawali",
+        "filename": "lechon-kawali_48g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lechon-kawali\\lechon-kawali_48g.png",
+        "grams": 48,
+        "food_area_ratio": 0.025
+    },
+    {
+        "dish_name": "lechon-kawali",
+        "filename": "lechon-kawali_513g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lechon-kawali\\lechon-kawali_513g.png",
+        "grams": 513,
+        "food_area_ratio": 0.136
+    },
+    {
+        "dish_name": "lechon-kawali",
+        "filename": "lechon-kawali_71g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lechon-kawali\\lechon-kawali_71g.png",
+        "grams": 71,
+        "food_area_ratio": 0.036
+    },
+    {
+        "dish_name": "lumpiang_shanghai",
+        "filename": "lumpiang_shanghai_19g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lumpiang_shanghai\\lumpiang_shanghai_19g.png",
+        "grams": 19,
+        "food_area_ratio": 0.008
+    },
+    {
+        "dish_name": "lumpiang_shanghai",
+        "filename": "lumpiang_shanghai_24g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lumpiang_shanghai\\lumpiang_shanghai_24g.png",
+        "grams": 24,
+        "food_area_ratio": 0.013
+    },
+    {
+        "dish_name": "lumpiang_shanghai",
+        "filename": "lumpiang_shanghai_31g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lumpiang_shanghai\\lumpiang_shanghai_31g.png",
+        "grams": 31,
+        "food_area_ratio": 0.017
+    },
+    {
+        "dish_name": "lumpiang_shanghai",
+        "filename": "lumpiang_shanghai_39g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lumpiang_shanghai\\lumpiang_shanghai_39g.png",
+        "grams": 39,
+        "food_area_ratio": 0.021
+    },
+    {
+        "dish_name": "lumpiang_shanghai",
+        "filename": "lumpiang_shanghai_51g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lumpiang_shanghai\\lumpiang_shanghai_51g.png",
+        "grams": 51,
+        "food_area_ratio": 0.023
+    },
+    {
+        "dish_name": "lumpiang_shanghai",
+        "filename": "lumpiang_shanghai_65g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lumpiang_shanghai\\lumpiang_shanghai_65g.png",
+        "grams": 65,
+        "food_area_ratio": 0.026
+    },
+    {
+        "dish_name": "lumpiang_shanghai",
+        "filename": "lumpiang_shanghai_83g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\lumpiang_shanghai\\lumpiang_shanghai_83g.png",
+        "grams": 83,
+        "food_area_ratio": 0.037
+    },
+    {
+        "dish_name": "paksiw",
+        "filename": "paksiw_102g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\paksiw\\paksiw_102g.png",
+        "grams": 102
+    },
+    {
+        "dish_name": "paksiw",
+        "filename": "paksiw_137g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\paksiw\\paksiw_137g.png",
+        "grams": 137
+    },
+    {
+        "dish_name": "paksiw",
+        "filename": "paksiw_184g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\paksiw\\paksiw_184g.png",
+        "grams": 184
+    },
+    {
+        "dish_name": "paksiw",
+        "filename": "paksiw_246g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\paksiw\\paksiw_246g.png",
+        "grams": 246
+    },
+    {
+        "dish_name": "paksiw",
+        "filename": "paksiw_330g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\paksiw\\paksiw_330g.png",
+        "grams": 330
+    },
+    {
+        "dish_name": "paksiw",
+        "filename": "paksiw_405g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\paksiw\\paksiw_405g.png",
+        "grams": 405
+    },
+    {
+        "dish_name": "paksiw",
+        "filename": "paksiw_77g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\paksiw\\paksiw_77g.png",
+        "grams": 77
+    },
+    {
+        "dish_name": "pancit",
+        "filename": "pancit_105g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\pancit\\pancit_105g.png",
+        "grams": 105,
+        "food_area_ratio": 0.081
+    },
+    {
+        "dish_name": "pancit",
+        "filename": "pancit_157g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\pancit\\pancit_157g.png",
+        "grams": 157,
+        "food_area_ratio": 0.098
+    },
+    {
+        "dish_name": "pancit",
+        "filename": "pancit_233g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\pancit\\pancit_233g.png",
+        "grams": 233,
+        "food_area_ratio": 0.116
+    },
+    {
+        "dish_name": "pancit",
+        "filename": "pancit_346g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\pancit\\pancit_346g.png",
+        "grams": 346,
+        "food_area_ratio": 0.133
+    },
+    {
+        "dish_name": "pancit",
+        "filename": "pancit_48g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\pancit\\pancit_48g.png",
+        "grams": 48,
+        "food_area_ratio": 0.043
+    },
+    {
+        "dish_name": "pancit",
+        "filename": "pancit_513g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\pancit\\pancit_513g.png",
+        "grams": 513,
+        "food_area_ratio": 0.168
+    },
+    {
+        "dish_name": "pancit",
+        "filename": "pancit_71g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\pancit\\pancit_71g.png",
+        "grams": 71,
+        "food_area_ratio": 0.059
+    },
+    {
+        "dish_name": "sinangag",
+        "filename": "sinangag_105g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sinangag\\sinangag_105g.png",
+        "grams": 105,
+        "food_area_ratio": 0.075
+    },
+    {
+        "dish_name": "sinangag",
+        "filename": "sinangag_157g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sinangag\\sinangag_157g.png",
+        "grams": 157,
+        "food_area_ratio": 0.087
+    },
+    {
+        "dish_name": "sinangag",
+        "filename": "sinangag_233g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sinangag\\sinangag_233g.png",
+        "grams": 233,
+        "food_area_ratio": 0.113
+    },
+    {
+        "dish_name": "sinangag",
+        "filename": "sinangag_346g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sinangag\\sinangag_346g.png",
+        "grams": 346,
+        "food_area_ratio": 0.156
+    },
+    {
+        "dish_name": "sinangag",
+        "filename": "sinangag_48g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sinangag\\sinangag_48g.png",
+        "grams": 48,
+        "food_area_ratio": 0.029
+    },
+    {
+        "dish_name": "sinangag",
+        "filename": "sinangag_513g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sinangag\\sinangag_513g.png",
+        "grams": 513,
+        "food_area_ratio": 0.173
+    },
+    {
+        "dish_name": "sinangag",
+        "filename": "sinangag_71g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sinangag\\sinangag_71g.png",
+        "grams": 71,
+        "food_area_ratio": 0.044
+    },
+    {
+        "dish_name": "sisig",
+        "filename": "sisig_105g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sisig\\sisig_105g.png",
+        "grams": 105,
+        "food_area_ratio": 0.047
+    },
+    {
+        "dish_name": "sisig",
+        "filename": "sisig_157g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sisig\\sisig_157g.png",
+        "grams": 157,
+        "food_area_ratio": 0.054
+    },
+    {
+        "dish_name": "sisig",
+        "filename": "sisig_233g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sisig\\sisig_233g.png",
+        "grams": 233,
+        "food_area_ratio": 0.083
+    },
+    {
+        "dish_name": "sisig",
+        "filename": "sisig_346g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sisig\\sisig_346g.png",
+        "grams": 346,
+        "food_area_ratio": 0.111
+    },
+    {
+        "dish_name": "sisig",
+        "filename": "sisig_48g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sisig\\sisig_48g.png",
+        "grams": 48,
+        "food_area_ratio": 0.021
+    },
+    {
+        "dish_name": "sisig",
+        "filename": "sisig_513g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sisig\\sisig_513g.png",
+        "grams": 513,
+        "food_area_ratio": 0.133
+    },
+    {
+        "dish_name": "sisig",
+        "filename": "sisig_71g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\sisig\\sisig_71g.png",
+        "grams": 71,
+        "food_area_ratio": 0.031
+    },
+    {
+        "dish_name": "tinola",
+        "filename": "tinola_102g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\tinola\\tinola_102g.png",
+        "grams": 102
+    },
+    {
+        "dish_name": "tinola",
+        "filename": "tinola_137g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\tinola\\tinola_137g.png",
+        "grams": 137
+    },
+    {
+        "dish_name": "tinola",
+        "filename": "tinola_184g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\tinola\\tinola_184g.png",
+        "grams": 184
+    },
+    {
+        "dish_name": "tinola",
+        "filename": "tinola_246g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\tinola\\tinola_246g.png",
+        "grams": 246
+    },
+    {
+        "dish_name": "tinola",
+        "filename": "tinola_330g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\tinola\\tinola_330g.png",
+        "grams": 330
+    },
+    {
+        "dish_name": "tinola",
+        "filename": "tinola_405g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\tinola\\tinola_405g.png",
+        "grams": 405
+    },
+    {
+        "dish_name": "tinola",
+        "filename": "tinola_77g.png",
+        "image_path": "C:/Users/Jeayan/Downloads/reference\\tinola\\tinola_77g.png",
+        "grams": 77
+    }
+]

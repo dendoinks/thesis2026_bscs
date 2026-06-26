@@ -1,0 +1,39 @@
+{
+  "sisig": [
+    {
+      "image": "48g.png",
+      "weight_g": 48,
+      "food_area_ratio": 0.02443968263160943
+    },
+    {
+      "image": "71g.png",
+      "weight_g": 71,
+      "food_area_ratio": 0.035107564263550606
+    },
+    {
+      "image": "105g.png",
+      "weight_g": 105,
+      "food_area_ratio": 0.05067715615283487
+    },
+    {
+      "image": "157g.png",
+      "weight_g": 157,
+      "food_area_ratio": 0.057684552307485495
+    },
+    {
+      "image": "233g.png",
+      "weight_g": 233,
+      "food_area_ratio": 0.08799991706922647
+    },
+    {
+      "image": "346g.png",
+      "weight_g": 346,
+      "food_area_ratio": 0.11706085915749487
+    },
+    {
+      "image": "513g.png",
+      "weight_g": 513,
+      "food_area_ratio": 0.13857758620689656
+    }
+  ]
+}

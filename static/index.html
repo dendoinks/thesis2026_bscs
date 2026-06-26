@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lutuin — Filipino Dish Analyzer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0e0c09;
+    --surface: #181410;
+    --card: #1e1a15;
+    --border: #2e2820;
+    --accent: #e8a245;
+    --accent2: #c46b2b;
+    --text: #f0e8d8;
+    --muted: #7a6e60;
+    --danger: #e85c45;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Mono', monospace;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 20% 10%, rgba(232,162,69,.08) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 40% at 80% 90%, rgba(196,107,43,.06) 0%, transparent 60%);
+    pointer-events: none; z-index: 0;
+  }
+
+  .grain {
+    position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: .35;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.15'/%3E%3C/svg%3E");
+  }
+
+  .wrap { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+
+  header { text-align: center; padding: 3rem 0 2.5rem; border-bottom: 1px solid var(--border); margin-bottom: 2.5rem; }
+  .logo-line { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: .5rem; }
+  .logo-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); animation: pulse 2s ease-in-out infinite; }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(.8)} }
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 6vw, 3.6rem);
+    font-weight: 700;
+    letter-spacing: -.02em;
+    background: linear-gradient(135deg, var(--text) 30%, var(--accent));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .tagline { color: var(--muted); font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; margin-top: .5rem; }
+
+  .mode-toggle {
+    display: flex; gap: .5rem; background: var(--surface); border: 1px solid var(--border);
+    border-radius: 6px; padding: 4px; margin-bottom: 2rem;
+  }
+  .mode-btn {
+    flex: 1; padding: .6rem 1rem; border: none; border-radius: 4px; cursor: pointer;
+    font-family: 'DM Mono', monospace; font-size: .8rem; letter-spacing: .05em;
+    color: var(--muted); background: transparent; transition: all .2s;
+  }
+  .mode-btn.active { background: var(--accent); color: #0e0c09; font-weight: 500; box-shadow: 0 0 18px rgba(232,162,69,.35); }
+  .mode-btn:hover:not(.active) { color: var(--text); }
+
+  .drop-zone {
+    border: 1.5px dashed var(--border); border-radius: 8px; padding: 3rem 2rem;
+    text-align: center; cursor: pointer; transition: all .25s; position: relative; overflow: hidden;
+    background: var(--surface);
+  }
+  .drop-zone:hover, .drop-zone.drag-over {
+    border-color: var(--accent); background: rgba(232,162,69,.04);
+    box-shadow: inset 0 0 30px rgba(232,162,69,.06);
+  }
+  .drop-zone input[type="file"] { display: none; }
+  .drop-icon { font-size: 2.5rem; margin-bottom: 1rem; opacity: .5; }
+  .drop-label { color: var(--muted); font-size: .8rem; line-height: 1.8; }
+  .drop-label strong { color: var(--accent); }
+  .preview-img { max-width: 100%; max-height: 280px; border-radius: 6px; object-fit: contain; display: block; margin: 0 auto; }
+
+  .analyze-btn {
+    width: 100%; margin-top: 1.2rem; padding: .9rem; border: none; border-radius: 6px;
+    background: var(--accent); color: #0e0c09;
+    font-family: 'DM Mono', monospace; font-size: .85rem; letter-spacing: .08em;
+    font-weight: 500; cursor: pointer; transition: all .2s; text-transform: uppercase;
+  }
+  .analyze-btn:hover:not(:disabled) { background: #f0b055; box-shadow: 0 0 24px rgba(232,162,69,.5); transform: translateY(-1px); }
+  .analyze-btn:disabled { opacity: .4; cursor: not-allowed; transform: none; }
+
+  .spinner { display: none; text-align: center; padding: 3rem; color: var(--muted); font-size: .8rem; }
+  .spinner.active { display: block; }
+  .spin { display: inline-block; width: 32px; height: 32px; border: 2px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin .7s linear infinite; margin-bottom: 1rem; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .results { margin-top: 2rem; animation: fadeUp .4s ease; }
+  @keyframes fadeUp { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+
+  /* ── Result header ── */
+  .result-header {
+    display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap;
+    border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 1.5rem;
+  }
+  .result-title { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--muted); font-style: italic; }
+  .result-summary { margin-left: auto; display: flex; gap: 1.2rem; align-items: flex-end; }
+  .summary-pill { text-align: right; }
+  .summary-pill .pill-val { font-size: 1.35rem; color: var(--accent); line-height: 1; }
+  .summary-pill .pill-label { font-size: .65rem; color: var(--muted); letter-spacing: .1em; text-transform: uppercase; margin-top: .25rem; }
+  .summary-divider { width: 1px; height: 2rem; background: var(--border); align-self: center; }
+
+  /* ── Single card ── */
+  .single-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+    padding: 1.8rem; display: flex; gap: 2rem; align-items: center;
+  }
+  .single-card img { width: 120px; height: 120px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+  .single-info { flex: 1; }
+  .dish-name {
+    font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 700;
+    color: var(--text); margin-bottom: .5rem; text-transform: capitalize;
+    text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 5px;
+  }
+  .conf-bar-wrap { margin-top: 1rem; }
+  .conf-bar-bg { height: 4px; background: var(--border); border-radius: 2px; overflow: hidden; }
+  .conf-bar-fill { height: 100%; background: linear-gradient(90deg, var(--accent2), var(--accent)); border-radius: 2px; transition: width .6s cubic-bezier(.4,0,.2,1); }
+  .meta-row { display: flex; gap: 1.5rem; margin-top: 1rem; flex-wrap: wrap; align-items: flex-end; }
+  .meta-item { display: flex; flex-direction: column; gap: .2rem; }
+  .meta-label { font-size: .65rem; color: var(--muted); letter-spacing: .12em; text-transform: uppercase; }
+  .meta-value { font-size: 1.1rem; color: var(--accent); }
+
+  /* ── Gram inputs ── */
+  .gram-input-wrap { display: flex; align-items: center; gap: .4rem; }
+  .gram-input {
+    background: rgba(184,200,232,.08); border: 1px solid rgba(184,200,232,.25); border-radius: 5px;
+    color: #b8c8e8; font-family: 'DM Mono', monospace; font-size: 1.0rem;
+    padding: .25rem .5rem; width: 80px; text-align: right; outline: none;
+    transition: border-color .2s, box-shadow .2s; -moz-appearance: textfield;
+  }
+  .gram-input::-webkit-outer-spin-button, .gram-input::-webkit-inner-spin-button { -webkit-appearance: none; }
+  .gram-input:focus { border-color: rgba(184,200,232,.6); box-shadow: 0 0 0 2px rgba(184,200,232,.12); }
+  .gram-unit { font-size: .8rem; color: var(--muted); }
+  .edit-hint { font-size: .6rem; color: var(--muted); letter-spacing: .06em; margin-top: .12rem; opacity: .65; }
+
+  .row-gram-wrap { display: flex; align-items: center; gap: .3rem; flex-shrink: 0; }
+  .row-gram-input {
+    background: rgba(184,200,232,.08); border: 1px solid rgba(184,200,232,.2); border-radius: 4px;
+    color: #b8c8e8; font-family: 'DM Mono', monospace; font-size: .78rem;
+    padding: .22rem .4rem; width: 62px; text-align: right; outline: none;
+    transition: border-color .2s; -moz-appearance: textfield;
+  }
+  .row-gram-input::-webkit-outer-spin-button, .row-gram-input::-webkit-inner-spin-button { -webkit-appearance: none; }
+  .row-gram-input:focus { border-color: rgba(184,200,232,.55); }
+  .row-gram-unit { font-size: .7rem; color: var(--muted); }
+
+  @keyframes calFlash { 0%{opacity:.55} 60%{opacity:1} 100%{opacity:1} }
+  .cal-flash { animation: calFlash .3s ease forwards; }
+
+  /* ── Multi-dish list ── */
+  .dish-list { display: flex; flex-direction: column; gap: 1rem; }
+
+  .dish-row {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+    padding: 1.1rem 1.4rem; display: flex; align-items: center; gap: 1rem;
+    transition: border-color .2s, opacity .25s, transform .25s;
+    overflow: hidden;
+  }
+  .dish-row:hover { border-color: var(--accent); }
+
+  /* removing state — shrink then vanish */
+  .dish-row.removing {
+    opacity: 0;
+    transform: translateX(18px);
+    pointer-events: none;
+  }
+
+  .dish-rank { font-size: .65rem; color: var(--muted); width: 1.2rem; text-align: center; flex-shrink: 0; }
+  .dish-row-name { flex: 1; font-family: 'Playfair Display', serif; font-size: 1.05rem; text-transform: capitalize; min-width: 0; }
+  .dish-row-conf { font-size: .72rem; color: var(--muted); white-space: nowrap; flex-shrink: 0; }
+  .dish-row-cal  { color: var(--accent); font-size: .92rem; white-space: nowrap; flex-shrink: 0; min-width: 82px; text-align: right; }
+
+  /* ── Remove button ── */
+  .remove-btn {
+    flex-shrink: 0;
+    width: 26px; height: 26px;
+    border: 1px solid rgba(232,92,69,.25);
+    border-radius: 5px;
+    background: rgba(232,92,69,.07);
+    color: var(--danger);
+    font-size: .85rem; line-height: 1;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: background .15s, border-color .15s, transform .1s;
+    opacity: .55;
+  }
+  .remove-btn:hover {
+    background: rgba(232,92,69,.18);
+    border-color: rgba(232,92,69,.55);
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  .remove-btn:active { transform: scale(.95); }
+
+  /* "all removed" empty state inside dish list */
+  .all-removed {
+    text-align: center; padding: 2rem 1rem;
+    background: var(--card); border: 1px dashed var(--border); border-radius: 8px;
+    color: var(--muted); font-size: .78rem; letter-spacing: .06em;
+    display: none;
+  }
+
+  /* ── Portion hint ── */
+  .portion-hint {
+    margin-top: .75rem; padding: .6rem 1rem; border-radius: 6px;
+    background: rgba(184,200,232,.04); border: 1px solid rgba(184,200,232,.1);
+    font-size: .68rem; color: var(--muted); letter-spacing: .05em;
+    display: flex; align-items: center; gap: .5rem;
+  }
+  .portion-hint::before { content: '✎'; font-size: .8rem; color: #b8c8e8; opacity: .6; }
+
+  /* ── Annotated image ── */
+  .annotated-section { margin-top: 2rem; }
+  .section-label {
+    font-size: .65rem; color: var(--muted); letter-spacing: .15em; text-transform: uppercase;
+    margin-bottom: 1rem; padding-bottom: .5rem; border-bottom: 1px solid var(--border);
+  }
+  .annotated-wrap { background: var(--card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; text-align: center; }
+  .annotated-wrap img { max-width: 100%; display: block; margin: 0 auto; }
+  .annotated-caption { font-size: .65rem; color: var(--muted); padding: .6rem 1rem; border-top: 1px solid var(--border); letter-spacing: .05em; }
+
+  .warning-box {
+    background: rgba(232,162,69,.08); border: 1px solid rgba(232,162,69,.25);
+    border-radius: 6px; padding: 1rem 1.2rem; color: var(--accent); font-size: .8rem; margin-top: 1rem;
+  }
+  .error-box {
+    background: rgba(232,92,69,.1); border: 1px solid rgba(232,92,69,.3);
+    border-radius: 6px; padding: 1rem 1.2rem; color: var(--danger); font-size: .8rem; margin-top: 1rem;
+  }
+
+
+  .static-gram {
+    font-size: 1.05rem;
+    color: #b8c8e8;
+    white-space: nowrap;
+  }
+
+  .lumpia-select-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+    min-width: 150px;
+    flex-shrink: 0;
+  }
+
+  .lumpia-select {
+    background: rgba(232,162,69,.08);
+    border: 1px solid rgba(232,162,69,.35);
+    border-radius: 5px;
+    color: var(--text);
+    font-family: 'DM Mono', monospace;
+    font-size: .72rem;
+    padding: .35rem .45rem;
+    outline: none;
+  }
+
+  .lumpia-select option {
+    background: var(--surface);
+    color: var(--text);
+  }
+
+  footer { text-align: center; color: var(--muted); font-size: .65rem; letter-spacing: .1em; padding-top: 3rem; border-top: 1px solid var(--border); margin-top: 3rem; }
+
+  @media(max-width:540px) {
+    .single-card { flex-direction: column; align-items: flex-start; }
+    .single-card img { width: 100%; height: 160px; }
+  }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="wrap">
+  <header>
+    <div class="logo-line">
+      <div class="logo-dot"></div>
+      <h1>Lutuin</h1>
+      <div class="logo-dot"></div>
+    </div>
+    <p class="tagline">Filipino Multi-Dish Analyzer &amp; Calorie Estimator</p>
+  </header>
+  <div class="drop-zone" id="dropzone"
+       onclick="document.getElementById('fileInput').click()"
+       ondragover="onDragOver(event)" ondragleave="onDragLeave(event)" ondrop="onDrop(event)">
+    <input type="file" id="fileInput" accept="image/*" onchange="onFileChange(event)" />
+    <div id="drop-content">
+      <div class="drop-icon">🍽</div>
+      <div class="drop-label">
+        <strong>Click to upload</strong> or drag &amp; drop<br/>PNG, JPG, WEBP — max 10 MB
+      </div>
+    </div>
+    <img id="preview" class="preview-img" style="display:none" />
+  </div>
+
+  <button class="analyze-btn" id="analyzeBtn" onclick="analyze()" disabled>Analyze Meal</button>
+
+  <div class="spinner" id="spinner">
+    <div class="spin"></div><br/>
+    <span id="spinner-text">Analyzing image…</span>
+  </div>
+
+  <div id="error-area"></div>
+  <div class="results" id="results" style="display:none"></div>
+
+  <footer>LUTUIN v1.0 &nbsp;·&nbsp; Powered by YOLOv8-Seg + EfficientNet Reference Matching</footer>
+</div>
+
+<script>
+  const mode = 'multi';
+  let selectedFile = null;
+  function onDragOver(e) { e.preventDefault(); document.getElementById('dropzone').classList.add('drag-over'); }
+  function onDragLeave()  { document.getElementById('dropzone').classList.remove('drag-over'); }
+  function onDrop(e) {
+    e.preventDefault();
+    document.getElementById('dropzone').classList.remove('drag-over');
+    const file = e.dataTransfer.files[0];
+    if (file) setFile(file);
+  }
+  function onFileChange(e) { if (e.target.files[0]) setFile(e.target.files[0]); }
+
+  function setFile(file) {
+    selectedFile = file;
+    const reader = new FileReader();
+    reader.onload = ev => {
+      const img = document.getElementById('preview');
+      img.src = ev.target.result;
+      img.style.display = 'block';
+      document.getElementById('drop-content').style.display = 'none';
+    };
+    reader.readAsDataURL(file);
+    document.getElementById('analyzeBtn').disabled = false;
+    document.getElementById('results').style.display = 'none';
+    document.getElementById('error-area').innerHTML = '';
+  }
+
+  async function analyze() {
+    if (!selectedFile) return;
+    const btn = document.getElementById('analyzeBtn');
+    btn.disabled = true;
+    document.getElementById('spinner').classList.add('active');
+    document.getElementById('results').style.display = 'none';
+    document.getElementById('error-area').innerHTML = '';
+
+    const spinnerTexts = [
+      'Running YOLOv8 segmentation…',
+      'Extracting dish embeddings…',
+      'Matching portion references…'
+    ];
+    let si = 0;
+    const spinInterval = setInterval(() => {
+      document.getElementById('spinner-text').textContent = spinnerTexts[si++ % spinnerTexts.length];
+    }, 900);
+
+    const fd = new FormData();
+    fd.append('image', selectedFile);
+
+    try {
+      const res = await fetch('/predict/multi', { method: 'POST', body: fd });
+      if (!res.ok) throw new Error(`Server returned ${res.status}`);
+      const data = await res.json();
+      clearInterval(spinInterval);
+      document.getElementById('spinner').classList.remove('active');
+      btn.disabled = false;
+      if (data.error) { showError(data.error); return; }
+      renderResults(data);
+    } catch (err) {
+      clearInterval(spinInterval);
+      document.getElementById('spinner').classList.remove('active');
+      btn.disabled = false;
+      console.error('Analyze error:', err);
+      showError(`Request failed: ${err.message}`);
+    }
+  }
+
+  function showError(msg) {
+    document.getElementById('error-area').innerHTML = `<div class="error-box">⚠ ${msg}</div>`;
+  }
+
+  function renderResults(data) {
+    const el = document.getElementById('results');
+    el.style.display = 'block';
+    el.innerHTML = renderMulti(data);
+    wireMulti(data);
+  }
+
+  function capitalize(s) {
+    return String(s || '').replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+  }
+
+  function isLumpiaDish(d) {
+    const text = `${d.dish || ''} ${d.raw_label || ''} ${d.reference_label || ''} ${d.dish_label_used || ''}`.toLowerCase();
+    return Boolean(d.is_lumpia) || text.includes('lumpia') || text.includes('lumpiang');
+  }
+
+  function getLumpiaOptions(d) {
+    const options = d.lumpia_fillings || d.lumpia_filling_options || null;
+    if (options) return options;
+
+    return {
+      pork: { label: 'Pork', calories_per_gram: 2.943, kcal_per_gram: 2.943 },
+      chicken: { label: 'Chicken', calories_per_gram: 2.50, kcal_per_gram: 2.50 },
+      beef: { label: 'Beef', calories_per_gram: 3.10, kcal_per_gram: 3.10 },
+      fish: { label: 'Fish', calories_per_gram: 2.20, kcal_per_gram: 2.20 },
+      shrimp: { label: 'Shrimp', calories_per_gram: 2.35, kcal_per_gram: 2.35 },
+      vegetable: { label: 'Vegetable', calories_per_gram: 1.60, kcal_per_gram: 1.60 }
+    };
+  }
+
+  function getLumpiaOptionsHTML(d, id) {
+    if (!isLumpiaDish(d)) return '';
+
+    const fillings = getLumpiaOptions(d);
+    const selected = d.lumpia_default_filling || 'pork';
+
+    const opts = Object.entries(fillings).map(([key, item]) => {
+      const label = item.label || capitalize(key);
+      const rate = Number(item.calories_per_gram || item.kcal_per_gram || item.rate || 0);
+      return `<option value="${key}" data-rate="${rate}" ${key === selected ? 'selected' : ''}>${label}</option>`;
+    }).join('');
+
+    return `
+      <div class="lumpia-select-wrap">
+        <span class="meta-label">Lumpia Filling</span>
+        <select class="lumpia-select" id="${id}">
+          ${opts}
+        </select>
+      </div>`;
+  }
+
+  function caloriesForDish(d) {
+    const grams = Number(d.grams || 0);
+    const rate = Number(d.calories_per_gram || d.kcal_per_gram || 0);
+    return Math.round(grams * rate);
+  }
+
+  /* ─────────────────────────────────────────────────────────
+     MULTI
+  ───────────────────────────────────────────────────────── */
+  function renderMulti(d) {
+    if (!d.dishes || d.dishes.length === 0) {
+      return `
+        <div class="result-header">
+          <span class="result-title">Multi-Dish Analysis</span>
+          <div class="result-summary">
+            <div class="summary-pill">
+              <div class="pill-val">0<small style="font-size:.7em">g</small></div>
+              <div class="pill-label">Total</div>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-pill">
+              <div class="pill-val">0</div>
+              <div class="pill-label">total kcal</div>
+            </div>
+          </div>
+        </div>
+        <div class="warning-box">⚠ ${d.warning || 'No dishes detected above the confidence threshold. Try a clearer image.'}</div>
+        ${d.thumbnail ? `
+          <div class="annotated-section" style="margin-top:1.5rem">
+            <div class="annotated-wrap">
+              <img src="data:image/png;base64,${d.thumbnail}" alt="uploaded image" />
+            </div>
+          </div>` : ''}`;
+    }
+
+    const rows = d.dishes.map((dish, i) => {
+      const g = (dish.grams > 0) ? dish.grams : 0;
+      const kcal = Math.round(dish.calories || caloriesForDish(dish));
+      const fillSelect = getLumpiaOptionsHTML(dish, `m-lumpia-filling-${i}`);
+      return `
+        <div class="dish-row" id="dish-row-${i}">
+          <span class="dish-rank" id="dish-rank-${i}">${i + 1}</span>
+          <span class="dish-row-name">${capitalize(dish.dish)}</span>
+          <span class="static-gram">${g} g</span>
+          ${fillSelect}
+          <span class="dish-row-conf">${Math.round(dish.confidence * 100)}%</span>
+          <span class="dish-row-cal" id="m-cal-${i}">${kcal} kcal</span>
+          <button class="remove-btn" id="remove-btn-${i}"
+            aria-label="Remove ${capitalize(dish.dish)}">✕</button>
+        </div>`;
+    }).join('');
+
+    const totalG   = d.total_grams != null ? d.total_grams : 0;
+    const totalCal = Math.round(d.total_calories);
+
+    const annotatedPanel = d.annotated ? `
+      <div class="annotated-section">
+        <div class="section-label">Detected Regions</div>
+        <div class="annotated-wrap">
+          <img src="data:image/png;base64,${d.annotated}" alt="annotated detections" />
+          <div class="annotated-caption">YOLOv8-seg regions · closest same-class portion reference per dish</div>
+        </div>
+      </div>` : '';
+
+    return `
+      <div class="result-header">
+        <span class="result-title">Multi-Dish Analysis</span>
+        <div class="result-summary">
+          <div class="summary-pill">
+            <div class="pill-val" id="m-summary-g">${totalG}<small style="font-size:.7em">g</small></div>
+            <div class="pill-label">Total Weight</div>
+          </div>
+          <div class="summary-divider"></div>
+          <div class="summary-pill">
+            <div class="pill-val" id="m-summary-cal">${totalCal}</div>
+            <div class="pill-label">total kcal</div>
+          </div>
+        </div>
+      </div>
+      <div class="dish-list" id="dish-list">
+        ${rows}
+        <div class="all-removed" id="all-removed">All dishes removed — try re-analyzing with a clearer image.</div>
+      </div>
+      <div class="portion-hint">Estimated grams are fixed from portion-reference matching. For lumpia, choose the filling type to adjust calories.</div>
+      ${annotatedPanel}`;
+  }
+
+  function wireMulti(d) {
+    if (!d.dishes || d.dishes.length === 0) return;
+
+    const n = d.dishes.length;
+    const removed = new Set();
+
+    function currentCalories(i) {
+      const dish = d.dishes[i];
+      const grams = Number(dish.grams || 0);
+      const select = document.getElementById(`m-lumpia-filling-${i}`);
+      const rate = select
+        ? Number(select.options[select.selectedIndex].dataset.rate || dish.calories_per_gram || dish.kcal_per_gram || 0)
+        : Number(dish.calories_per_gram || dish.kcal_per_gram || 0);
+      return Math.round(grams * rate);
+    }
+
+    function recalcAll() {
+      let totalG = 0, totalCal = 0;
+      for (let i = 0; i < n; i++) {
+        if (removed.has(i)) continue;
+        const dish = d.dishes[i];
+        const g = Number(dish.grams || 0);
+        const newCal = currentCalories(i);
+        const calEl = document.getElementById(`m-cal-${i}`);
+        if (calEl) calEl.textContent = `${newCal} kcal`;
+        totalG += g;
+        totalCal += newCal;
+      }
+      document.getElementById('m-summary-g').innerHTML = `${totalG}<small style="font-size:.7em">g</small>`;
+      document.getElementById('m-summary-cal').textContent = totalCal;
+    }
+
+    function renumberRanks() {
+      let rank = 1;
+      for (let i = 0; i < n; i++) {
+        if (removed.has(i)) continue;
+        document.getElementById(`dish-rank-${i}`).textContent = rank++;
+      }
+    }
+
+    for (let i = 0; i < n; i++) {
+      const select = document.getElementById(`m-lumpia-filling-${i}`);
+      if (select) {
+        select.addEventListener('change', () => {
+          if (removed.has(i)) return;
+          const calEl = document.getElementById(`m-cal-${i}`);
+          if (calEl) {
+            calEl.classList.remove('cal-flash');
+            void calEl.offsetWidth;
+            calEl.classList.add('cal-flash');
+          }
+          recalcAll();
+        });
+      }
+    }
+
+    for (let i = 0; i < n; i++) {
+      document.getElementById(`remove-btn-${i}`).addEventListener('click', () => {
+        if (removed.has(i)) return;
+        removed.add(i);
+
+        const row = document.getElementById(`dish-row-${i}`);
+        row.classList.add('removing');
+
+        setTimeout(() => {
+          row.style.display = 'none';
+          renumberRanks();
+          recalcAll();
+          if (removed.size === n) {
+            document.getElementById('all-removed').style.display = 'block';
+          }
+        }, 260);
+      });
+    }
+  }
+
+</script>
+</body>
+</html>
